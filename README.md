@@ -1,29 +1,103 @@
-<h1 align="center">Hello world👋</h1>
-<h2 align="center">I'm Daffa Tangguh Ananda Kurniawan</h2>
-<h3 align="center">Multi passionate dude with interests ranging from art and sports to photography, videography, and travel. I thrive on challenges and spend my free time learning new things. Let's connect and share our experiences!</h3>
+ <div align="center">
 
-![DJI_20231129_113318_491-2](https://github.com/DaffaTan/DaffaTan/assets/130416907/f986fb6b-d5f5-4e03-9f88-b58a5e707660)
+# DAFFA ANANDA
 
-<h1 align="center">Get to know my abilites😋</h1>
-<h3 align="center">Outside my academic pursuits, I've cultivated a range of skills that reflect my diverse interests: I navigate the swift game of Ice Hockey, find discipline and technique in Mixed Martial Arts and Boxing, and express my creative side through playing the Guitar. Whether aiming for the perfect strike in Bowling or conquering slopes with Snowboarding, I thrive on diverse challenges. Additionally, my passion for storytelling comes to life through Cinematic Video Making, where I capture and weave moments into visually compelling narratives. These skills not only showcase my                         versatility but also contribute to a well-rounded and dynamic persona.</h3>
+### `Creating • Exploring • Learning`
 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=daffatan" alt="daffatan" /></a> </p>
+*A curious mind with a creative soul.*
 
-<p align="center"> 🌱 I’m currently learning **Software Architecture** </p>
+I'm a multi-passionate individual with interests that span technology, art, sports, photography, videography, and travel.
 
-<p align="center"> 💬 Ask me about **Anything i mention above** </p>
+I enjoy exploring different disciplines, challenging myself, and turning curiosity into experiences. Whether it's building something, capturing a moment, or learning a new skill, I'm always looking for something worth exploring.
 
-<p align="center"> 📫 How to reach me **daffatangguh02@gmail.com** </p>
+[![Instagram](https://img.shields.io/badge/Instagram-@inidapaaaaaa-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/inidapaaaaaa)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:daffatangguh02@gmail.com)
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="[https://linkedin.com/in/daffa-tangguh-ananda](https://www.linkedin.com/in/daffa-tangguh-ananda-6a340b22a/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="daffa tangguh ananda" height="30" width="40" /></a>
-<a href="https://instagram.com/inidapaaaaaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="inidapaaaaaa" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=daffatan&show_icons=true&locale=en&layout=compact" alt="daffatan" /></p>
+<div align="center">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=daffatan&show_icons=true&locale=en" alt="daffatan" /></p>
+<img src="https://github.com/DaffaTan/DaffaTan/assets/130416907/f986fb6b-d5f5-4e03-9f88-b58a5e707660" width="100%" alt="A moment captured through my lens"/>
+
+<sub>Somewhere between exploring and experiencing.</sub>
+
+</div>
+
+---
+
+## 01 / A LITTLE ABOUT ME
+
+```yaml
+name: Daffa Tangguh Ananda Kurniawan
+field: Software Engineering
+mindset: Always curious, always exploring
+currently_learning: Software Architecture
+interests:
+  - Technology & Innovation
+  - Photography & Cinematography
+  - Sports & Adventure
+  - Art & Creative Expression
+  - Travel & Exploration
+```
+
+## 02 / BEYOND THE SCREEN
+
+I believe there's more to life than just what happens behind a screen.
+
+From the intensity of **Ice Hockey, Mixed Martial Arts, and Boxing** to the creativity of **Guitar, Cinematic Videography, and Photography**, I enjoy experiences that challenge different sides of myself.
+
+A few things I've explored along the way:
+
+- 🏒 Ice Hockey
+- 🥊 Mixed Martial Arts & Boxing
+- 🎸 Guitar
+- 🎳 Bowling
+- 🏂 Snowboarding
+- 🎬 Cinematic Video Making
+- 📷 Photography
+- 🌍 Travelling
+
+Different interests, one common theme: **the joy of learning something new.**
+
+## 03 / MY TOOLKIT
+
+A collection of tools and technologies I've explored through my academic, technical, and creative pursuits.
+
+<div align="center">
+
+### Development & Technology
+
+<img src="https://skillicons.dev/icons?i=cpp,dart,flutter,firebase,js,mysql,matlab" />
+
+### Design & Creative
+
+<img src="https://skillicons.dev/icons?i=figma,ps" />
+
+</div>
+
+## 04 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=daffatan&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daffatan&layout=compact&hide_border=true&theme=transparent" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=daffatan&theme=flat&no-frame=true&no-bg=true&margin-w=8" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### LET'S CONNECT.
+
+*Always open to new ideas, interesting conversations, and meaningful experiences.*
+
+**Thanks for stopping by. Have a great day!**
+
+</div>
