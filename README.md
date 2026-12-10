@@ -17,13 +17,15 @@ I enjoy exploring different disciplines, challenging myself, and turning curiosi
 
 ---
 
+
 <div align="center">
-
-<img src="https://github.com/DaffaTan/DaffaTan/assets/130416907/f986fb6b-d5f5-4e03-9f88-b58a5e707660" width="100%" alt="A moment captured through my lens"/>
-
-<sub>Somewhere between exploring and experiencing.</sub>
-
+  <img
+    src="https://github.com/DaffaTan/DaffaTan/assets/130416907/f986fb6b-d5f5-4e03-9f88-b58a5e707660"
+    width="100%"
+    alt="Daffa's photography"
+  />
 </div>
+
 
 ---
 
