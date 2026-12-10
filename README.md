@@ -18,14 +18,6 @@ I enjoy exploring different disciplines, challenging myself, and turning curiosi
 ---
 
 
-<div align="center">
-  <img
-    src="https://github.com/DaffaTan/DaffaTan/assets/130416907/f986fb6b-d5f5-4e03-9f88-b58a5e707660"
-    width="100%"
-    alt="Daffa's photography"
-  />
-</div>
-
 
 ---
 
@@ -79,22 +71,6 @@ A collection of tools and technologies I've explored through my academic, techni
 
 </div>
 
-## 04 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=daffatan&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daffatan&layout=compact&hide_border=true&theme=transparent" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=daffatan&theme=flat&no-frame=true&no-bg=true&margin-w=8" width="100%" />
-
-</div>
-
----
-
-<div align="center">
 
 ### LET'S CONNECT.
 
